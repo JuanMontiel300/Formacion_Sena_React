@@ -1,4 +1,11 @@
-export function PropertyCard({ title, location, price, image,type }) {
+import type { PropertyType } from '../../types/propertyType';
+
+type PropertyCardProps = {
+  property: PropertyType;
+}
+
+export function PropertyCard({ property }: PropertyCardProps) {
+  const { title, location, price, image, type } = property;
   return (
     <article className="property-card">
       <img
