@@ -1,0 +1,7 @@
+.PokemonList{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 2fr));
+    gap: 2rem;
+    margin: 3rem;
+    padding: 2rem;
+}
